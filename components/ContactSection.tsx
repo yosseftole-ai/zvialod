@@ -72,7 +72,7 @@ const ContactSection: React.FC = () => {
                   loading="lazy" 
                   allowFullScreen
                   referrerPolicy="no-referrer-when-downgrade"
-                  src="https://maps.google.com/maps?q=Katznelson+4,+Lod&t=&z=15&ie=UTF8&iwloc=&output=embed"
+                  src="https://maps.google.com/maps?q=כצנלסון+4+לוד&t=&z=15&ie=UTF8&iwloc=&output=embed"
                   title="מפת הגעה לישיבה"
                 ></iframe>
               </div>
