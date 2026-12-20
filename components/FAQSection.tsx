@@ -44,7 +44,7 @@ const FAQSection: React.FC = () => {
                 openId === item.id ? 'max-h-96 opacity-100' : 'max-h-0 opacity-0'
               }`}
             >
-              <div className="p-4 pt-0 text-gray-600 leading-relaxed border-t border-blue-100/50">
+              <div className="p-4 pt-0 text-gray-600 leading-relaxed border-t border-blue-100/50 whitespace-pre-line">
                 {item.answer}
               </div>
             </div>
